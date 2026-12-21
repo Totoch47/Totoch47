@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Totoch47
+- 👋 Hi, I’m @Totoch
 - 👀 I’m interested in Game Dev & Soft Dev
 - 🌱 I’m currently learning C#, Py & Unity Software
 - 💞️ I’m looking to collaborate on my project Pokémon 3DX on Unity
